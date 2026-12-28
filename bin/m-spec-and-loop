@@ -1,0 +1,17 @@
+#!/usr/bin/env node
+'use strict';
+
+const { main } = require('../lib/cli');
+
+main(process.argv.slice(2)).then(
+  (code) => {
+    process.exitCode = typeof code === 'number' ? code : 0;
+  },
+  (err) => {
+    process.stderr.write(`[m-spec-and-loop] fatal error: ${err && err.message ? err.message : String(err)}\n`);
+    if (process.env.MSL_DEBUG === '1' && err && err.stack) {
+      process.stderr.write(err.stack + '\n');
+    }
+    process.exitCode = 1;
+  }
+);

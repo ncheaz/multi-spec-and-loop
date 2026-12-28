@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "upstreams": {
+    "pstack": {
+      "repo": "https://github.com/backnotprop/pstack.git",
+      "branch": "main",
+      "license": "MIT",
+      "author": "Lauren Tan (@poteto)"
+    },
+    "claude-plugins-official": {
+      "repo": "https://github.com/anthropics/claude-plugins-official.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "author": "Anthropic / Boris Cherny et al."
+    }
+  },
+  "skills": [
+    { "name": "create-verification-skill", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/create-verification-skill", "role": "verifier", "license": "MIT" },
+    { "name": "maintain-verification-skill", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/maintain-verification-skill", "role": "maintainer", "license": "MIT" },
+    { "name": "interrogate", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/interrogate", "role": "reviewer", "license": "MIT" },
+    { "name": "correct", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/correct", "role": "maintainer", "license": "MIT" },
+    { "name": "tdd", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/tdd", "role": "builder", "license": "MIT" },
+    { "name": "reflect", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/reflect", "role": "maintainer", "license": "MIT" },
+    { "name": "blast-radius", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/blast-radius", "role": "reviewer", "license": "MIT" },
+    { "name": "architect", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/architect", "role": "builder", "license": "MIT" },
+    { "name": "show-me-your-work", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/show-me-your-work", "role": "verifier", "license": "MIT" },
+    { "name": "unslop", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/unslop", "role": "all", "license": "MIT" },
+    { "name": "principle-prove-it-works", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/principle-prove-it-works", "role": "verifier", "license": "MIT" },
+    { "name": "principle-encode-lessons-in-structure", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/principle-encode-lessons-in-structure", "role": "maintainer", "license": "MIT" },
+    { "name": "principle-never-block-on-the-human", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/principle-never-block-on-the-human", "role": "builder", "license": "MIT" },
+    { "name": "principle-build-the-lever", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/principle-build-the-lever", "role": "builder", "license": "MIT" },
+    { "name": "principle-boundary-discipline", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/principle-boundary-discipline", "role": "reviewer", "license": "MIT" },
+    { "name": "principle-guard-the-context-window", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/principle-guard-the-context-window", "role": "all", "license": "MIT" },
+    { "name": "principle-sequence-verifiable-units", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/principle-sequence-verifiable-units", "role": "builder", "license": "MIT" },
+    { "name": "principle-test-behavior-not-implementation", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/principle-test-behavior-not-implementation", "role": "builder", "license": "MIT" },
+    { "name": "principle-fix-root-causes", "source": "pstack", "mode": "verbatim", "upstreamPath": "skills/principle-fix-root-causes", "role": "builder", "license": "MIT" },
+    { "name": "factory-verify", "source": "multi-spec-and-loop", "mode": "factory-adapted", "inspiredBy": ["Boris Cherny /verify", "Lauren Tan create-verification-skill", "chrome-devtools-mcp"], "role": "verifier", "license": "MIT" },
+    { "name": "factory-review", "source": "claude-plugins-official", "mode": "factory-adapted", "inspiredBy": ["Anthropic code-review", "Anthropic pr-review-toolkit", "Lauren Tan interrogate"], "role": "reviewer", "license": "Apache-2.0 / MIT" },
+    { "name": "factory-openspec-author", "source": "multi-spec-and-loop", "mode": "factory-native", "inspiredBy": ["spec-and-loop OPENSPEC-RALPH-BP.md", "Lauren Tan feature-map"], "role": "builder", "license": "MIT" },
+    { "name": "factory-harness-maintainer", "source": "claude-plugins-official", "mode": "factory-adapted", "inspiredBy": ["Anthropic claude-md-improver", "Lauren Tan correct", "Boris Cherny routines"], "role": "maintainer", "license": "Apache-2.0 / MIT" }
+  ]
+}
