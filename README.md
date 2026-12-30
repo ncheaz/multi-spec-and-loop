@@ -7,7 +7,7 @@
 [![Node.js >= 24](https://img.shields.io/badge/node-%3E%3D24.0.0-brightgreen.svg)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
-**[5-Minute Quick Start](./QUICKSTART.md)** · **[Ralph-Friendly OpenSpec Rules](./docs/OPENSPEC-RALPH-BP.md)** · **[Third-Party Skill Notices](./THIRD-PARTY-NOTICES.md)**
+**[5-Minute Quick Start](./docs/QUICKSTART.md)** · **[Sample Autonomous Factory](./docs/SAMPLE-FACTORY.md)** · **[Ralph-Friendly OpenSpec Rules](./docs/OPENSPEC-RALPH-BP.md)** · **[Third-Party Skill Notices](./docs/THIRD-PARTY-NOTICES.md)**
 
 ---
 
@@ -64,6 +64,8 @@ flowchart TD
     I --> J
     L -. "Promote repeat critiques & refresh map" .-> Setup
 ```
+
+> **See a real end-to-end autonomous build:** Read [docs/SAMPLE-FACTORY.md](./docs/SAMPLE-FACTORY.md) to trace how a single prompt built ***Lawnfall: Plants vs. Zombies 3D Tetris*** ([`ncheaz/pvz-tetris-3d`](https://github.com/ncheaz/pvz-tetris-3d) + external factory [`ncheaz/pvz-tetris-3d_factory`](https://github.com/ncheaz/pvz-tetris-3d_factory)) from factory setup and OpenSpec authoring through parallel worktrees, Chrome DevTools MCP verification, isolated multi-lens review, mutation Skill Evals, and merged stacked PRs.
 
 ---
 
@@ -268,7 +270,7 @@ The static HTML dashboard (`.factory/dashboard.html`) auto-refreshes across ever
 
 ## Bundled Skills & Attribution
 
-`multi-spec-and-loop` bundles **23 curated skills** ready out of the box (offline & deterministic in CI/containers), with full upstream attribution in [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md):
+`multi-spec-and-loop` bundles **23 curated skills** ready out of the box (offline & deterministic in CI/containers), with full upstream attribution in [docs/THIRD-PARTY-NOTICES.md](./docs/THIRD-PARTY-NOTICES.md):
 
 - **Verbatim from Lauren Tan's `pstack` (MIT):** `create-verification-skill`, `maintain-verification-skill`, `interrogate`, `correct`, `tdd`, `reflect`, `blast-radius`, `architect`, `show-me-your-work`, `unslop`, `principle-prove-it-works`, `principle-encode-lessons-in-structure`, `principle-never-block-on-the-human`, `principle-build-the-lever`, `principle-boundary-discipline`, `principle-guard-the-context-window`, `principle-sequence-verifiable-units`, `principle-test-behavior-not-implementation`, `principle-fix-root-causes`.
 - **Factory-Adapted from Anthropic / Boris Cherny (`claude-plugins-official`, Apache-2.0) & `spec-and-loop`:** `factory-verify` (Chrome DevTools MCP runtime proof), `factory-review` (multi-lens high-signal diff review), `factory-openspec-author` (Ralph-safe OpenSpec authoring), `factory-harness-maintainer` (AGENTS.md & guardrail hygiene).
@@ -284,4 +286,4 @@ npm run pack:check
 
 ## License
 
-MIT (see [LICENSE](./LICENSE) and [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md)).
+MIT (see [LICENSE](./LICENSE) and [docs/THIRD-PARTY-NOTICES.md](./docs/THIRD-PARTY-NOTICES.md)).
