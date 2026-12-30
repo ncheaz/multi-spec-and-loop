@@ -214,3 +214,9 @@ Review screenshots, console/network status, risk tier (`AUTO_MERGE_ELIGIBLE` vs 
 | `Strict evidence gate failed` | Verifier returned `PASS` without saving any screenshot/log file in `evidenceDir`. | Check `verifier-transcript.log`, confirm `chrome-devtools-mcp` in `m-spec-and-loop doctor`, and verify Chrome/Chromium is installed. |
 | Dashboard shows `INTERRUPTED` | Overnight worker was killed or crashed mid-stage. | Re-run `m-spec-and-loop run --change <name>` to resume cleanly from the last completed task. |
 | Worktree tests fail with missing deps | Target repo had no `node_modules` installed or uses custom setup. | Run `npm install` in target repo (auto-symlinked into worktrees) or set `vcs.worktreeSetupCommand` in `.factory/config.json`. |
+
+---
+
+## See a Complete Real-World Example
+
+Want to see an entire project built from one prompt through external factory setup, OpenSpec validation, parallel execution, Chrome DevTools MCP proofs, isolated reviews, and stacked PRs? Read the [Sample Autonomous Software Factory Walkthrough](./SAMPLE-FACTORY.md).

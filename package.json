@@ -12,9 +12,7 @@
     "skills/",
     "docs/",
     "README.md",
-    "QUICKSTART.md",
-    "LICENSE",
-    "THIRD-PARTY-NOTICES.md"
+    "LICENSE"
   ],
   "scripts": {
     "test": "node --test tests/unit/*.test.js tests/integration/*.test.js",
